@@ -1,4 +1,4 @@
-You are given an array of integers. Your task is to implement the merge sort algorithm to sort the array in ascending order.
+/* You are given an array of integers. Your task is to implement the merge sort algorithm to sort the array in ascending order.
 Input:
 •	An array arr of length n (1 ≤ n ≤ 10⁵)
 •	Array elements are integers (positive, negative, or zero)
@@ -8,7 +8,7 @@ Example:
 Input: [38, 27, 43, 3, 9, 82, 10]
 Output: [3, 9, 10, 27, 38, 43, 82]
 
-Solve : 
+Solve : */
 
 #include <iostream>
 #include <vector>
